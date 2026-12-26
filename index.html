@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FF6B35">
+  <title>洋葱学园 · Web 预览</title>
+  <meta name="description" content="洋葱学园学习 App 原型的网页预览版：首页、课程、章节练习、我的、课程详情与视频播放。">
+  <meta property="og:title" content="洋葱学园 · Web 预览">
+  <meta property="og:description" content="由 HarmonyOS 原型转换而来的学习 App 网页预览版。">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="phone" id="phone">
+    <main class="view" id="view" aria-live="polite"></main>
+
+    <nav class="tabbar" id="tabbar" aria-label="主导航">
+      <a class="tab" href="#/home" data-tab="home">
+        <span class="tab-icon" aria-hidden="true">🏠</span>
+        <span class="tab-label">首页</span>
+      </a>
+      <a class="tab" href="#/courses" data-tab="courses">
+        <span class="tab-icon" aria-hidden="true">📚</span>
+        <span class="tab-label">课程</span>
+      </a>
+      <a class="tab" href="#/practice" data-tab="practice">
+        <span class="tab-icon" aria-hidden="true">✏️</span>
+        <span class="tab-label">练习</span>
+      </a>
+      <a class="tab" href="#/profile" data-tab="profile">
+        <span class="tab-icon" aria-hidden="true">👤</span>
+        <span class="tab-label">我的</span>
+      </a>
+    </nav>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <noscript>
+    <p style="padding:24px;text-align:center;font-family:sans-serif;">这个预览页面需要启用 JavaScript。</p>
+  </noscript>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

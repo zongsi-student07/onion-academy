@@ -1,0 +1,76 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "primary",
+      "value": "#FF6B35"
+    },
+    {
+      "name": "primary_light",
+      "value": "#FF8C5A"
+    },
+    {
+      "name": "secondary",
+      "value": "#004E89"
+    },
+    {
+      "name": "background",
+      "value": "#F5F6FA"
+    },
+    {
+      "name": "card_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "text_primary",
+      "value": "#1A1A2E"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#6B7280"
+    },
+    {
+      "name": "text_light",
+      "value": "#9CA3AF"
+    },
+    {
+      "name": "divider",
+      "value": "#E5E7EB"
+    },
+    {
+      "name": "success",
+      "value": "#10B981"
+    },
+    {
+      "name": "error",
+      "value": "#EF4444"
+    },
+    {
+      "name": "math_color",
+      "value": "#FF6B35"
+    },
+    {
+      "name": "chinese_color",
+      "value": "#1D4ED8"
+    },
+    {
+      "name": "english_color",
+      "value": "#7C3AED"
+    },
+    {
+      "name": "physics_color",
+      "value": "#059669"
+    },
+    {
+      "name": "chemistry_color",
+      "value": "#D97706"
+    },
+    {
+      "name": "biology_color",
+      "value": "#DC2626"
+    }
+  ]
+}

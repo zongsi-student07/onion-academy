@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "entry_name",
+      "value": "洋葱学园"
+    },
+    {
+      "name": "home_title",
+      "value": "首页"
+    },
+    {
+      "name": "course_title",
+      "value": "课程"
+    },
+    {
+      "name": "exercise_title",
+      "value": "练习"
+    },
+    {
+      "name": "profile_title",
+      "value": "我的"
+    }
+  ]
+}

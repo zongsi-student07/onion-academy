@@ -1,0 +1,72 @@
+{
+  "string": [
+    {
+      "name": "entry_name",
+      "value": "Onion Academy"
+    },
+    {
+      "name": "home_title",
+      "value": "Home"
+    },
+    {
+      "name": "course_title",
+      "value": "Courses"
+    },
+    {
+      "name": "exercise_title",
+      "value": "Practice"
+    },
+    {
+      "name": "profile_title",
+      "value": "Profile"
+    },
+    {
+      "name": "recommended_courses",
+      "value": "Recommended"
+    },
+    {
+      "name": "popular_subjects",
+      "value": "Popular Subjects"
+    },
+    {
+      "name": "continue_learning",
+      "value": "Continue Learning"
+    },
+    {
+      "name": "start_learning",
+      "value": "Start Learning"
+    },
+    {
+      "name": "learning_progress",
+      "value": "Learning Progress"
+    },
+    {
+      "name": "study_time",
+      "value": "Study Time"
+    },
+    {
+      "name": "courses_completed",
+      "value": "Completed"
+    },
+    {
+      "name": "quiz_title",
+      "value": "Quiz"
+    },
+    {
+      "name": "submit_answer",
+      "value": "Submit"
+    },
+    {
+      "name": "next_question",
+      "value": "Next"
+    },
+    {
+      "name": "correct_answer",
+      "value": "Correct!"
+    },
+    {
+      "name": "wrong_answer",
+      "value": "Incorrect"
+    }
+  ]
+}

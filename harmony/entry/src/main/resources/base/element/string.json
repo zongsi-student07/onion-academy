@@ -1,0 +1,96 @@
+{
+  "string": [
+    {
+      "name": "entry_name",
+      "value": "洋葱学园"
+    },
+    {
+      "name": "home_title",
+      "value": "首页"
+    },
+    {
+      "name": "course_title",
+      "value": "课程"
+    },
+    {
+      "name": "exercise_title",
+      "value": "练习"
+    },
+    {
+      "name": "profile_title",
+      "value": "我的"
+    },
+    {
+      "name": "recommended_courses",
+      "value": "推荐课程"
+    },
+    {
+      "name": "popular_subjects",
+      "value": "热门学科"
+    },
+    {
+      "name": "continue_learning",
+      "value": "继续学习"
+    },
+    {
+      "name": "start_learning",
+      "value": "开始学习"
+    },
+    {
+      "name": "learning_progress",
+      "value": "学习进度"
+    },
+    {
+      "name": "study_time",
+      "value": "学习时长"
+    },
+    {
+      "name": "courses_completed",
+      "value": "已完成课程"
+    },
+    {
+      "name": "quiz_title",
+      "value": "章节练习"
+    },
+    {
+      "name": "submit_answer",
+      "value": "提交答案"
+    },
+    {
+      "name": "next_question",
+      "value": "下一题"
+    },
+    {
+      "name": "correct_answer",
+      "value": "回答正确！"
+    },
+    {
+      "name": "wrong_answer",
+      "value": "回答错误"
+    },
+    {
+      "name": "math",
+      "value": "数学"
+    },
+    {
+      "name": "chinese",
+      "value": "语文"
+    },
+    {
+      "name": "english",
+      "value": "英语"
+    },
+    {
+      "name": "physics",
+      "value": "物理"
+    },
+    {
+      "name": "chemistry",
+      "value": "化学"
+    },
+    {
+      "name": "biology",
+      "value": "生物"
+    }
+  ]
+}

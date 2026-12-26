@@ -1,0 +1,9 @@
+{
+  "modelVersion": "5.0.0",
+  "version": "6.1.0",
+  "general": {
+    "hvigorVersion": ">=3.0.0",
+    "toolsVersion": "3.0.0"
+  },
+  "modelType": "app"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "洋葱学园主模块",
+  "main": "",
+  "types": "",
+  "dependencies": {
+    "@ohos/harmony-ai": "1.0.0"
+  }
+}

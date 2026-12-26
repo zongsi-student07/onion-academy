@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/HomePage",
+    "pages/CourseList",
+    "pages/CourseDetail",
+    "pages/VideoPlayer",
+    "pages/ExercisePage",
+    "pages/ProfilePage"
+  ]
+}
